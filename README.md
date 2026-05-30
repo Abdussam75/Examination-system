@@ -46,7 +46,7 @@ It is designed to manage student registration, study information, and exam-relat
 
 ## 👨‍💻 Author
 - Name: Abdusslam Masaoud Ahmed
-- GitHub: https://github.com/Abdusslam75
+- GitHub: https://github.com/Abdussam75/
 
 ---
 
